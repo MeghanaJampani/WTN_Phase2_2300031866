@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "rollNumber": "CS2024001",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@university.edu",
+    "department": "Computer Science",
+    "year": 3,
+    "gpa": 8.9,
+    "marks": [
+      { "subject": "Java & Spring Boot", "score": 92 },
+      { "subject": "React JS", "score": 88 },
+      { "subject": "Databases", "score": 85 }
+    ]
+  },
+  {
+    "id": 2,
+    "rollNumber": "EC2024002",
+    "name": "Diya Patel",
+    "email": "diya.patel@university.edu",
+    "department": "Electronics",
+    "year": 2,
+    "gpa": 9.1,
+    "marks": [
+      { "subject": "Digital Signal Processing", "score": 94 },
+      { "subject": "Microcontrollers", "score": 89 },
+      { "subject": "Web Development", "score": 90 }
+    ]
+  },
+  {
+    "id": 3,
+    "rollNumber": "IT2024003",
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer@university.edu",
+    "department": "Information Technology",
+    "year": 4,
+    "gpa": 9.3,
+    "marks": [
+      { "subject": "Cloud Architecture", "score": 95 },
+      { "subject": "TypeScript & Angular", "score": 91 },
+      { "subject": "DevOps", "score": 92 }
+    ]
+  },
+  {
+    "id": 4,
+    "rollNumber": "ME2024004",
+    "name": "Karthik Reddy",
+    "email": "karthik.reddy@university.edu",
+    "department": "Mechanical",
+    "year": 3,
+    "gpa": 7.8,
+    "marks": [
+      { "subject": "Thermodynamics", "score": 79 },
+      { "subject": "CAD/CAM", "score": 81 },
+      { "subject": "Programming in JS", "score": 75 }
+    ]
+  }
+]

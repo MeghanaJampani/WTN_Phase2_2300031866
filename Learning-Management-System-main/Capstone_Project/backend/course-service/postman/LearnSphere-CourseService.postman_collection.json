@@ -1,0 +1,102 @@
+{
+  "info": {
+    "name": "LearnSphere LMS - Course Service",
+    "description": "CRUD, filtering, validation, and status endpoints for the Java 21 Spring Boot Course Service.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8082"
+    },
+    {
+      "key": "courseId",
+      "value": "1"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Create Course (201 Created)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Spring Boot & Microservices Mastery\",\n  \"description\": \"Design, build, and deploy production-ready REST APIs with Spring Boot, JPA, and MySQL.\",\n  \"category\": \"Backend\",\n  \"level\": \"INTERMEDIATE\",\n  \"price\": 49.99,\n  \"duration\": \"14 hours\",\n  \"instructorName\": \"Dr. Priya Nair\",\n  \"instructorId\": \"usr-instructor-1\",\n  \"status\": \"PUBLISHED\"\n}"
+        },
+        "url": "{{baseUrl}}/api/courses"
+      }
+    },
+    {
+      "name": "2. Get All Courses (200 OK)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/courses"
+      }
+    },
+    {
+      "name": "3. Filter & Search Courses",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/courses?search=Spring&category=Backend&level=INTERMEDIATE&status=PUBLISHED&sortBy=price&sortDir=asc"
+      }
+    },
+    {
+      "name": "4. Get Course By ID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/courses/{{courseId}}"
+      }
+    },
+    {
+      "name": "5. Get Course Stats",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/courses/stats"
+      }
+    },
+    {
+      "name": "6. Update Course (PUT)",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Spring Boot & Microservices Mastery (2026)\",\n  \"description\": \"Updated curriculum covering Java 21, Spring Data JPA, validation, Docker, and MySQL.\",\n  \"category\": \"Backend\",\n  \"level\": \"ADVANCED\",\n  \"price\": 59.99,\n  \"duration\": \"16 hours\",\n  \"instructorName\": \"Dr. Priya Nair\",\n  \"status\": \"PUBLISHED\"\n}"
+        },
+        "url": "{{baseUrl}}/api/courses/{{courseId}}"
+      }
+    },
+    {
+      "name": "7. Update Course Status (PATCH)",
+      "request": {
+        "method": "PATCH",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"ARCHIVED\"\n}"
+        },
+        "url": "{{baseUrl}}/api/courses/{{courseId}}/status"
+      }
+    },
+    {
+      "name": "8. Validation Error Test (400 Bad Request)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Hi\",\n  \"description\": \"Short\",\n  \"price\": -10\n}"
+        },
+        "url": "{{baseUrl}}/api/courses"
+      }
+    },
+    {
+      "name": "9. Delete Course (204 No Content)",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/courses/{{courseId}}"
+      }
+    }
+  ]
+}

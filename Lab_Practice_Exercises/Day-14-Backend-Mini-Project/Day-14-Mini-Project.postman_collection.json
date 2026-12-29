@@ -1,0 +1,17 @@
+{
+  "info": {
+    "name": "Day 14 - Student Management Microservices Capstone",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "Gateway - Register Student (Publishes Kafka Event)", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "url": "http://localhost:8080/api/students", "body": { "mode": "raw", "raw": "{\n  \"rollNumber\": \"CS2024100\",\n  \"name\": \"Kavya Menon\",\n  \"email\": \"kavya.menon@university.edu\",\n  \"department\": \"Computer Science\",\n  \"year\": 2\n}" } } },
+    { "name": "Gateway - List Students", "request": { "method": "GET", "url": "http://localhost:8080/api/students" } },
+    { "name": "Gateway - Student Details (Feign + Resilience4J)", "request": { "method": "GET", "url": "http://localhost:8080/api/students/1/details" } },
+    { "name": "Gateway - List Courses", "request": { "method": "GET", "url": "http://localhost:8080/api/courses" } },
+    { "name": "Gateway - List Marks", "request": { "method": "GET", "url": "http://localhost:8080/api/marks" } },
+    { "name": "Gateway - Marks Kafka Events", "request": { "method": "GET", "url": "http://localhost:8080/api/marks/events" } },
+    { "name": "Swagger UI - Student Service", "request": { "method": "GET", "url": "http://localhost:8081/swagger-ui.html" } },
+    { "name": "Swagger UI - Course Service", "request": { "method": "GET", "url": "http://localhost:8082/swagger-ui.html" } },
+    { "name": "Swagger UI - Marks Service", "request": { "method": "GET", "url": "http://localhost:8083/swagger-ui.html" } }
+  ]
+}

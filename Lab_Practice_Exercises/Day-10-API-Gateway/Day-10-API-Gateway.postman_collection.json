@@ -1,0 +1,28 @@
+{
+  "info": {
+    "name": "Day 10 - API Gateway vs Direct Service Access",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Via API Gateway (Port 8080)",
+      "item": [
+        { "name": "Gateway - Get Students", "request": { "method": "GET", "url": "http://localhost:8080/api/students" } },
+        { "name": "Gateway - Get Student By ID", "request": { "method": "GET", "url": "http://localhost:8080/api/students/1" } },
+        { "name": "Gateway - Get Courses", "request": { "method": "GET", "url": "http://localhost:8080/api/courses" } },
+        { "name": "Gateway - Get Marks", "request": { "method": "GET", "url": "http://localhost:8080/api/marks" } },
+        { "name": "Gateway - Get Marks By Student", "request": { "method": "GET", "url": "http://localhost:8080/api/marks/student/1" } },
+        { "name": "Gateway - Student Details (Feign)", "request": { "method": "GET", "url": "http://localhost:8080/api/students/1/details" } },
+        { "name": "Gateway - Health", "request": { "method": "GET", "url": "http://localhost:8080/actuator/health" } }
+      ]
+    },
+    {
+      "name": "Direct Microservice Access",
+      "item": [
+        { "name": "Direct - Get Students (8081)", "request": { "method": "GET", "url": "http://localhost:8081/students" } },
+        { "name": "Direct - Get Courses (8082)", "request": { "method": "GET", "url": "http://localhost:8082/courses" } },
+        { "name": "Direct - Get Marks (8083)", "request": { "method": "GET", "url": "http://localhost:8083/marks" } }
+      ]
+    }
+  ]
+}

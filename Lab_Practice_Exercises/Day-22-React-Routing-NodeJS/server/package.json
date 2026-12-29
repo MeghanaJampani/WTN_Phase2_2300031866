@@ -1,0 +1,10 @@
+{
+  "name": "day-22-nodejs-server",
+  "version": "1.0.0",
+  "description": "Day 22 Node.js HTTP Server demonstrating modules, npm, buffers, streams, and fs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node demos/nodeCoreDemo.js"
+  }
+}

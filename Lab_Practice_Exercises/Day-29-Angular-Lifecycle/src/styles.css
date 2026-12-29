@@ -1,0 +1,6 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f7fb; color: #1e293b; }
+.container { max-width: 960px; margin: 24px auto; padding: 0 20px; display: grid; gap: 16px; }
+.card { background: #fff; padding: 18px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+button { background: #1d4ed8; color: #fff; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; margin-right: 8px; }
+button.secondary { background: #475569; }
+.log-box { background: #0f172a; color: #a7f3d0; font-family: monospace; font-size: 0.84rem; padding: 12px; border-radius: 8px; max-height: 280px; overflow-y: auto; }

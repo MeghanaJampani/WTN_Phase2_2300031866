@@ -1,0 +1,10 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f7fb; color: #1e293b; }
+.container { max-width: 1000px; margin: 24px auto; padding: 0 20px; display: grid; gap: 18px; }
+.card { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid #e2e8f0; padding: 9px; text-align: left; }
+th { background: #f1f5f9; }
+.honors { background: #ecfdf5; }
+.regular { background: #fff; }
+.warning { background: #fef3c7; }
+select { padding: 7px 10px; border-radius: 6px; border: 1px solid #cbd5e1; }

@@ -1,0 +1,68 @@
+{
+  "info": {
+    "name": "Day 08 - Microservices Split (Student, Course, Marks)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Student Service (8081)",
+      "item": [
+        { "name": "Get All Students", "request": { "method": "GET", "url": "http://localhost:8081/students" } },
+        { "name": "Get Student By ID", "request": { "method": "GET", "url": "http://localhost:8081/students/1" } },
+        {
+          "name": "Create Student",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "http://localhost:8081/students",
+            "body": { "mode": "raw", "raw": "{\n  \"rollNumber\": \"CS2024010\",\n  \"name\": \"Sneha Nair\",\n  \"email\": \"sneha.nair@university.edu\",\n  \"department\": \"Computer Science\",\n  \"year\": 2\n}" }
+          }
+        },
+        {
+          "name": "Update Student",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "http://localhost:8081/students/1",
+            "body": { "mode": "raw", "raw": "{\n  \"rollNumber\": \"CS2024001\",\n  \"name\": \"Aarav Sharma\",\n  \"email\": \"aarav.sharma@university.edu\",\n  \"department\": \"AI & ML\",\n  \"year\": 4\n}" }
+          }
+        },
+        { "name": "Delete Student", "request": { "method": "DELETE", "url": "http://localhost:8081/students/4" } }
+      ]
+    },
+    {
+      "name": "Course Service (8082)",
+      "item": [
+        { "name": "Get All Courses", "request": { "method": "GET", "url": "http://localhost:8082/courses" } },
+        { "name": "Get Course By ID", "request": { "method": "GET", "url": "http://localhost:8082/courses/1" } },
+        {
+          "name": "Create Course",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "http://localhost:8082/courses",
+            "body": { "mode": "raw", "raw": "{\n  \"courseCode\": \"IT305\",\n  \"title\": \"Cloud Native Architecture\",\n  \"credits\": 4,\n  \"instructor\": \"Prof. Neha Gupta\"\n}" }
+          }
+        },
+        { "name": "Delete Course", "request": { "method": "DELETE", "url": "http://localhost:8082/courses/4" } }
+      ]
+    },
+    {
+      "name": "Marks Service (8083)",
+      "item": [
+        { "name": "Get All Marks", "request": { "method": "GET", "url": "http://localhost:8083/marks" } },
+        { "name": "Get Marks By Student", "request": { "method": "GET", "url": "http://localhost:8083/marks/student/1" } },
+        {
+          "name": "Create Marks",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "http://localhost:8083/marks",
+            "body": { "mode": "raw", "raw": "{\n  \"studentId\": 1,\n  \"courseId\": 1,\n  \"score\": 94.5,\n  \"semester\": \"SEM-6\"\n}" }
+          }
+        },
+        { "name": "Delete Marks", "request": { "method": "DELETE", "url": "http://localhost:8083/marks/5" } }
+      ]
+    }
+  ]
+}
